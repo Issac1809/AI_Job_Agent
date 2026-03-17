@@ -1,0 +1,19 @@
+
+{
+    "configNaukri" : {
+        "domainUrl" : "https://www.naukri.com",  
+        "jobTitle" : "QA Engineer, QA Automation, SDET, Software Test Engineer",
+        "experience" : "3 years",
+        "location" : "Bangalore, Chennai, Coimbatore, Remote",
+        "freshnessDays" : 15,
+        "waitSeconds" : 5000
+    },
+
+    "configLinkedIn" : {
+        "domainUrl" : "https://www.linkedin.com",  
+        "jobTitle" : "QA Automation",
+        "experience" : "3 years",
+        "location" : "Bangalore",
+        "waitSeconds" : 5000
+    }
+}
